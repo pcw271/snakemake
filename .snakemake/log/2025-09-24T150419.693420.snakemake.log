@@ -1,0 +1,6 @@
+Building DAG of jobs...
+MissingInputException in rule all in file "/Users/pei-chen_wu/snakemake-tutorial/Snakefile", line 2:
+Missing input files for rule all:
+    affected files:
+        sorted_reads/B.bam,bai
+        sorted_reads/A.bam,bai

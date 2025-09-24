@@ -1,0 +1,27 @@
+Assuming unrestricted shared filesystem usage.
+None
+host: Pei-Chens-MacBook-Air-2.local
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job              count
+-------------  -------
+samtools_sort        1
+total                1
+
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Sep 24 14:57:24 2025]
+localrule samtools_sort:
+    input: mapped_reads/B.bam
+    output: sorted_reads/B.bam
+    jobid: 0
+    reason: Missing output files: sorted_reads/B.bam
+    wildcards: sample=B
+    resources: tmpdir=/var/folders/fn/9_6vy9pj4z501j4q5k3fy7sh0000gn/T
+[Wed Sep 24 14:57:24 2025]
+Finished jobid: 0 (Rule: samtools_sort)
+1 of 1 steps (100%) done
+Complete log(s): /Users/pei-chen_wu/snakemake-tutorial/.snakemake/log/2025-09-24T145724.156835.snakemake.log

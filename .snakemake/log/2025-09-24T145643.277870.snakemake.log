@@ -1,0 +1,27 @@
+Assuming unrestricted shared filesystem usage.
+None
+host: Pei-Chens-MacBook-Air-2.local
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job        count
+-------  -------
+bwa_map        1
+total          1
+
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Sep 24 14:56:43 2025]
+localrule bwa_map:
+    input: data/genome.fa, data/samples/B.fastq
+    output: mapped_reads/B.bam
+    jobid: 0
+    reason: Updated input files: data/samples/B.fastq
+    wildcards: sample=B
+    resources: tmpdir=/var/folders/fn/9_6vy9pj4z501j4q5k3fy7sh0000gn/T
+[Wed Sep 24 14:56:43 2025]
+Finished jobid: 0 (Rule: bwa_map)
+1 of 1 steps (100%) done
+Complete log(s): /Users/pei-chen_wu/snakemake-tutorial/.snakemake/log/2025-09-24T145643.277870.snakemake.log
